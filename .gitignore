@@ -1,0 +1,9 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+.python-version
+uv.lock
+*.tfrecord
+*.npy
+*.npz

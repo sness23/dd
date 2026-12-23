@@ -1,0 +1,18 @@
+[project]
+name = "dikdik"
+version = "0.0.1"
+description = "Data pipeline for dikdik.me — YouTube-8M ingestion and SOM training"
+requires-python = ">=3.10"
+dependencies = [
+    "tfrecord>=1.14",
+    "requests>=2.31",
+    "tqdm>=4.66",
+    "numpy>=1.26",
+    "minisom>=2.3",
+    "scipy>=1.11",
+    "sentence-transformers>=2.7",
+    "Pillow>=10.0",
+]
+
+[tool.uv]
+package = false

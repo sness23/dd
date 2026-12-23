@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
+  <title>dikdik.me</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="root">
+    <div id="focused" class="view">
+      <img id="thumb" alt="" decoding="async">
+      <div id="player-wrap"><div id="player"></div></div>
+      <div id="audio-hint">muted · tap or swipe to enable sound</div>
+      <div id="bookmark-badge" class="hidden">★</div>
+      <div id="meta">
+        <div id="title"></div>
+        <div id="tags"></div>
+        <div id="pos"></div>
+      </div>
+    </div>
+    <canvas id="map" class="view hidden"></canvas>
+    <button id="search-toggle" type="button">search</button>
+    <div id="search-overlay" class="hidden">
+      <input id="search-input" type="search" placeholder="search the map…"
+             autocomplete="off" autocapitalize="off" spellcheck="false"
+             enterkeyhint="search">
+      <div id="search-status"></div>
+    </div>
+    <div id="hint">swipe · pinch to see the map · tap search · press ? for keys</div>
+    <div id="help-overlay" class="hidden">
+      <div id="help-card">
+        <div id="help-title">keys</div>
+        <dl>
+          <dt>← → ↑ ↓</dt><dd>move one cell (both views)</dd>
+          <dt>g</dt><dd>toggle map view</dd>
+          <dt>m</dt><dd>toggle mute</dd>
+          <dt>space</dt><dd>play / pause</dd>
+          <dt>/</dt><dd>open search</dd>
+          <dt>esc</dt><dd>close search / leave map / close this</dd>
+          <dt>u</dt><dd>force unmute (fallback)</dd>
+          <dt>?</dt><dd>show / hide this</dd>
+        </dl>
+        <div id="help-title" style="margin-top: 18px;">map view only</div>
+        <dl>
+          <dt>drag</dt><dd>pan</dd>
+          <dt>pinch</dt><dd>continuous zoom</dd>
+          <dt>+ / -</dt><dd>zoom in / out</dd>
+          <dt>0</dt><dd>reset to fit</dd>
+          <dt>c</dt><dd>center on cursor</dd>
+          <dt>tap tile</dt><dd>focus + play that cell</dd>
+        </dl>
+        <div id="help-hint">tap anywhere to close</div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
